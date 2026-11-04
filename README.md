@@ -1,1 +1,12 @@
-# Tung-Tung
+https://education.badrag.net/
+https://education.coadautodoor.com/
+https://education.hippocentre.ru/
+https://thanks.princesaleia.cl/
+https://reallyeducation.geckobungalow.com/
+https://de65f25rwcp70.cloudfront.net/
+https://s3.amazonaws.com/pinepractice/index.html
+https://s3.us-east-1.amazonaws.com/pinepractice/index.html
+https://s3-external-1.amazonaws.com/pinepractice/index.html
+https://pinepractice.s3.amazonaws.com/index.html
+https://pinepractice.s3.us-east-1.amazonaws.com/index.html
+https://pinepractice.s3-external-1.amazonaws.com/index.html
